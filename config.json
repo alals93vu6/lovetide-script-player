@@ -1,0 +1,16 @@
+{
+  "playerName": "阿金",
+  "letterSpeed": 0.02,
+  "names": {
+    "Narrator": "",
+    "旁白": "",
+    "Player": "pName",
+    "玩家": "pName",
+    "主角": "pName",
+    "protagonist": "由香",
+    "Yuka": "由香",
+    "Support1": "老闆",
+    "guest": "客人",
+    "演出": "演出"
+  }
+}

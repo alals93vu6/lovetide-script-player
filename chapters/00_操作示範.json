@@ -1,0 +1,10 @@
+[
+  {"DialogIndex": "1", "ActorName": "旁白", "Dialog": "這是操作示範。字會一個一個跑出來，還沒跑完時點左鍵，整句會直接顯示。"},
+  {"DialogIndex": "2", "ActorName": "旁白", "Dialog": "整句都顯示之後，再點一下就到下一句。空白鍵和 Enter 也可以。"},
+  {"DialogIndex": "3", "ActorName": "由香", "Dialog": "說話的人會出現在名牌上，旁白不會有名牌。"},
+  {"DialogIndex": "4", "ActorName": "玩家", "Dialog": "台詞裡的 pName 會自動換成 config.json 設定的玩家名稱。"},
+  {"DialogIndex": "5", "ActorName": "由香", "Dialog": "覺得哪句怪怪的，就按「標記」，或直接按 M。備註可以留空。"},
+  {"DialogIndex": "6", "ActorName": "旁白", "Dialog": "「紀錄」會列出這章看過的台詞，在那邊也能標記，或跳回任何一句。滾輪往上也能打開。"},
+  {"DialogIndex": "7", "ActorName": "旁白", "Dialog": "這句開頭有轉場，因為 FadeType 是 TRUE。", "FadeType": "TRUE"},
+  {"DialogIndex": "8", "ActorName": "旁白", "Dialog": "右鍵可以藏起對話框，按住 Ctrl 會快轉。把自己的章節放進 chapters 之後，這個檔案就可以刪掉。"}
+]

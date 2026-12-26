@@ -1,0 +1,5 @@
+# 劇本與標記不進版本控制（這個 repo 是公開的）
+/chapters/*
+!/chapters/00_操作示範.json
+/marks/*
+!/marks/.gitkeep
